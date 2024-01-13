@@ -1,3 +1,3 @@
-Welcome to the A3UExtender-Androids wiki!
+# Welcome to this wiki!
 
-Want to make your own [Extender Addon](https://github.com/Westalgie/A3UExtender)?
+**Want to make your own [Extender Addon](https://github.com/Westalgie/A3UExtender)?**
